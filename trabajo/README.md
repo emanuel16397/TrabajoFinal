@@ -21,7 +21,3 @@ Sistema de gestión de inventario desarrollado en **Java + Maven**, aplicando lo
 - **JUnit 5**
 - **JUnit Platform Suite** (para Smoke y Regression tests)
 
----
-
-## 🧩 Estructura del Proyecto
-
